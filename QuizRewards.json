@@ -1,12 +1,12 @@
 {
   
   "updatedWrongCoin":{
-"Rewards":3,
- "Interstials":1
+"Rewards":7,
+ "Interstials":5
   },
   "updatedRightCoin":{
-"Rewards":5,
- "Interstials":3
+"Rewards":12,
+ "Interstials":10
   },
   "updatedNextButtonCoin":3
 }
